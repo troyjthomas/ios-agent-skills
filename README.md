@@ -2,10 +2,10 @@
 
 > Production-grade skills for building native iOS apps with AI coding agents. No code required.
 
-A skill pack for **designers and non-developers** who build SwiftUI apps using Claude Code. 18 skills encoding the workflows, quality gates, and native-first patterns that produce App Store-quality results.
+A skill pack for **designers and non-developers** who build SwiftUI apps using Claude Code. 25 skills encoding the workflows, quality gates, and native-first patterns that produce App Store-quality results.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-20-blue.svg)](#skill-map)
+[![Skills](https://img.shields.io/badge/skills-25-blue.svg)](#skill-map)
 [![Agents](https://img.shields.io/badge/agents-3-purple.svg)](#agents)
 
 ## Why This Exists
@@ -75,7 +75,7 @@ claude --version
 curl -fsSL https://raw.githubusercontent.com/troyjthomas/ios-agent-skills/main/install.sh | bash
 ```
 
-This installs all 18 skills, 3 agent personas, and reference files into `~/.claude/skills/`.
+This installs all 25 skills, 3 agent personas, and reference files into `~/.claude/skills/`.
 
 #### Step 1.3: Set Up MCP Servers
 
@@ -548,6 +548,7 @@ Three tools, three purposes:
 | [data-persistence](skills/data-persistence/SKILL.md) | SwiftData models, queries, state propagation |
 | [testing-strategy](skills/testing-strategy/SKILL.md) | Automated + manual testing, CI/CD |
 | [polish-and-refinement](skills/polish-and-refinement/SKILL.md) | Liquid Glass, haptics, dark mode, accessibility |
+| [feel-inspector](skills/feel-inspector/SKILL.md) | Shake a debug build to tune springs, shadows, sizes and haptics by hand |
 | [device-testing](skills/device-testing/SKILL.md) | Real device testing checklist |
 | [app-store-prep](skills/app-store-prep/SKILL.md) | TestFlight, metadata, App Store submission |
 | [post-launch](skills/post-launch/SKILL.md) | Crash reporting, feedback loops, versioning |
